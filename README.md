@@ -2,7 +2,7 @@
 
 Своя сеть для игр с друзьями, как будто все сидят в одной комнате. Windows 10 и 11, 64 бита. Один файл: он и установщик, и программа.
 
-## [Скачать XLan 27.1.3](https://github.com/InsideX-O/xlan-download/raw/main/XLan-Setup.exe)
+## [Скачать XLan 27.1.4](https://github.com/InsideX-O/xlan-download/raw/main/XLan-Setup.exe)
 
 - Открой файл и нажми «Установить».
 - Работает по приглашению: нужна ссылка от друга, у которого XLan уже есть.
@@ -21,4 +21,4 @@
 - Журнал: что случилось, почему и что делать.
 - Русский, українська, English, čeština, հայերեն.
 
-Сборка 202701011918, SHA-256: `6d06a75c3deaa475ff17cd1e5be97b0b164e30f76fd3130bb87133c37efad3bc`
+Сборка 202701012020, SHA-256: `caf686d0ebdbd5b008a8d6e7e7fbecb4ad00d329db7f237a1e269b1bcf760c71`
