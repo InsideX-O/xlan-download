@@ -1,0 +1,10 @@
+{
+  "app": {
+    "version": "1.0.0",
+    "build": 202701011627,
+    "url": "https://github.com/InsideX-O/xlan-download/raw/b202701011627/XLan-Setup.exe",
+    "size": 10094151,
+    "sha256": "236d4902c5ce2a03aff3f590d4d3958b782635fff5b415bd53b02560a35e24cb",
+    "signature": "a694b930627dbee104b1ac851b54d8fafa58777f9c1fd8f1fc99a5d29710266836a50ed8b3b19664c2f91585176bc42ea828a5a41affb18cdd4b8e64faf89607"
+  }
+}
