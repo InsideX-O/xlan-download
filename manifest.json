@@ -1,10 +1,10 @@
 {
   "app": {
-    "version": "27.1.4",
-    "build": 202701012020,
-    "url": "https://github.com/InsideX-O/xlan-download/raw/b202701012020/XLan-Setup.exe",
-    "size": 10265159,
-    "sha256": "caf686d0ebdbd5b008a8d6e7e7fbecb4ad00d329db7f237a1e269b1bcf760c71",
-    "signature": "101e2234d8a98490b69ad7b56dcc5e163352c418c61befb86838551936e0bd19b0116c63a8702e7623a5eaf7eac45ae06d2d5c7e5ffaaefa353b1718374d640d"
+    "version": "27.1.5",
+    "build": 202701012313,
+    "url": "https://github.com/InsideX-O/xlan-download/raw/b202701012313/XLan-Setup.exe",
+    "size": 10269767,
+    "sha256": "032fdb33b18f5439411cf5e818714b310c165ee979c51812f3b22d36dc731e76",
+    "signature": "043d83e05f1e6b8457c07a89bf323c9792fcae3d7d428cc0093e2950c0bcf9f226659c7389839d8807364aced5cd02de0626f771cb5627a55a93df1b3466d904"
   }
 }
